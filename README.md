@@ -45,6 +45,7 @@ goal is to maintain a consistent streak without skipping even a single day
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1380-number-of-closed-islands](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1380-number-of-closed-islands) |
 | [1396-count-servers-that-communicate](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1396-count-servers-that-communicate) |
+| [1459-apply-discount-every-n-orders](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1459-apply-discount-every-n-orders) |
 | [1477-product-of-the-last-k-numbers](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1477-product-of-the-last-k-numbers) |
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1486-find-the-distance-value-between-two-arrays) |
 | [1692-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1692-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -98,6 +99,7 @@ goal is to maintain a consistent streak without skipping even a single day
 ## Hash Table
 |  |
 | ------- |
+| [1459-apply-discount-every-n-orders](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1459-apply-discount-every-n-orders) |
 | [2833-count-zero-request-servers](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2833-count-zero-request-servers) |
 | [3139-subarrays-distinct-element-sum-of-squares-ii](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3139-subarrays-distinct-element-sum-of-squares-ii) |
 | [3153-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3153-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -263,6 +265,7 @@ goal is to maintain a consistent streak without skipping even a single day
 ## Design
 |  |
 | ------- |
+| [1459-apply-discount-every-n-orders](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1459-apply-discount-every-n-orders) |
 | [1477-product-of-the-last-k-numbers](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1477-product-of-the-last-k-numbers) |
 ## Data Stream
 |  |
