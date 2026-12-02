@@ -74,6 +74,7 @@ goal is to maintain a consistent streak without skipping even a single day
 ## Binary Search
 |  |
 | ------- |
+| [1307-ugly-number-iii](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1307-ugly-number-iii) |
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1486-find-the-distance-value-between-two-arrays) |
 | [2210-find-target-indices-after-sorting-array](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2210-find-target-indices-after-sorting-array) |
 | [2418-minimum-sum-of-squared-difference](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2418-minimum-sum-of-squared-difference) |
@@ -116,6 +117,7 @@ goal is to maintain a consistent streak without skipping even a single day
 |  |
 | ------- |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1307-ugly-number-iii](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1307-ugly-number-iii) |
 | [1477-product-of-the-last-k-numbers](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1477-product-of-the-last-k-numbers) |
 | [1692-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1692-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2496-count-days-spent-together](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2496-count-days-spent-together) |
@@ -171,6 +173,7 @@ goal is to maintain a consistent streak without skipping even a single day
 ## Combinatorics
 |  |
 | ------- |
+| [1307-ugly-number-iii](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1307-ugly-number-iii) |
 | [1692-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1692-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Binary Tree
 |  |
@@ -261,6 +264,7 @@ goal is to maintain a consistent streak without skipping even a single day
 ## Number Theory
 |  |
 | ------- |
+| [1307-ugly-number-iii](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1307-ugly-number-iii) |
 | [3702-maximum-subarray-with-equal-products](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3702-maximum-subarray-with-equal-products) |
 ## Design
 |  |
@@ -275,4 +279,20 @@ goal is to maintain a consistent streak without skipping even a single day
 |  |
 | ------- |
 | [1477-product-of-the-last-k-numbers](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1477-product-of-the-last-k-numbers) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1307-ugly-number-iii](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1307-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1307-ugly-number-iii](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1307-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1307-ugly-number-iii](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1307-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1307-ugly-number-iii](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1307-ugly-number-iii) |
 <!---LeetCode Topics End-->
