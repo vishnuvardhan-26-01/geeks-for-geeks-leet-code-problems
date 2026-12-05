@@ -17,6 +17,7 @@ goal is to maintain a consistent streak without skipping even a single day
 | [2496-count-days-spent-together](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2496-count-days-spent-together) |
 | [2879-minimum-changes-to-make-k-semi-palindromes](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2879-minimum-changes-to-make-k-semi-palindromes) |
 | [3576-find-subtree-sizes-after-changes](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3576-find-subtree-sizes-after-changes) |
+| [3860-resulting-string-after-adjacent-removals](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3860-resulting-string-after-adjacent-removals) |
 | [4104-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4104-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [4220-minimum-operations-to-sort-a-string](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4220-minimum-operations-to-sort-a-string) |
 | [4264-first-matching-character-from-both-ends](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4264-first-matching-character-from-both-ends) |
@@ -26,6 +27,7 @@ goal is to maintain a consistent streak without skipping even a single day
 | [1078-remove-outermost-parentheses](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1078-remove-outermost-parentheses) |
 | [1648-minimum-insertions-to-balance-a-parentheses-string](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1648-minimum-insertions-to-balance-a-parentheses-string) |
 | [3674-count-non-decreasing-subarrays-after-k-operations](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3674-count-non-decreasing-subarrays-after-k-operations) |
+| [3860-resulting-string-after-adjacent-removals](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3860-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -261,6 +263,7 @@ goal is to maintain a consistent streak without skipping even a single day
 | ------- |
 | [2361-calculate-digit-sum-of-a-string](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2361-calculate-digit-sum-of-a-string) |
 | [3625-stone-removal-game](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3625-stone-removal-game) |
+| [3860-resulting-string-after-adjacent-removals](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3860-resulting-string-after-adjacent-removals) |
 ## Rolling Hash
 |  |
 | ------- |
