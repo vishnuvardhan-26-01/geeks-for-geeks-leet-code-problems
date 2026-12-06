@@ -55,6 +55,7 @@ goal is to maintain a consistent streak without skipping even a single day
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1486-find-the-distance-value-between-two-arrays) |
 | [1692-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1692-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2012-process-tasks-using-servers](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2012-process-tasks-using-servers) |
+| [2201-valid-arrangement-of-pairs](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2201-valid-arrangement-of-pairs) |
 | [2210-find-target-indices-after-sorting-array](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2210-find-target-indices-after-sorting-array) |
 | [2418-minimum-sum-of-squared-difference](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2418-minimum-sum-of-squared-difference) |
 | [2833-count-zero-request-servers](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2833-count-zero-request-servers) |
@@ -203,6 +204,7 @@ goal is to maintain a consistent streak without skipping even a single day
 | [1309-sort-items-by-groups-respecting-dependencies](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
 | [1380-number-of-closed-islands](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1380-number-of-closed-islands) |
 | [1396-count-servers-that-communicate](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1396-count-servers-that-communicate) |
+| [2201-valid-arrangement-of-pairs](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2201-valid-arrangement-of-pairs) |
 | [3576-find-subtree-sizes-after-changes](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3576-find-subtree-sizes-after-changes) |
 | [3823-count-islands-with-total-value-divisible-by-k](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3823-count-islands-with-total-value-divisible-by-k) |
 ## Breadth-First Search
@@ -225,6 +227,7 @@ goal is to maintain a consistent streak without skipping even a single day
 |  |
 | ------- |
 | [1309-sort-items-by-groups-respecting-dependencies](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
+| [2201-valid-arrangement-of-pairs](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2201-valid-arrangement-of-pairs) |
 | [4104-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4104-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 |  |
@@ -318,4 +321,16 @@ goal is to maintain a consistent streak without skipping even a single day
 |  |
 | ------- |
 | [1309-sort-items-by-groups-respecting-dependencies](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2201-valid-arrangement-of-pairs](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2201-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2201-valid-arrangement-of-pairs](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2201-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2201-valid-arrangement-of-pairs](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2201-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
