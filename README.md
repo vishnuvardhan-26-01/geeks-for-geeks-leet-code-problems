@@ -12,6 +12,7 @@ goal is to maintain a consistent streak without skipping even a single day
 | [1078-remove-outermost-parentheses](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1078-remove-outermost-parentheses) |
 | [1308-smallest-string-with-swaps](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1308-smallest-string-with-swaps) |
 | [1648-minimum-insertions-to-balance-a-parentheses-string](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1648-minimum-insertions-to-balance-a-parentheses-string) |
+| [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2243-check-if-all-as-appears-before-all-bs) |
 | [2361-calculate-digit-sum-of-a-string](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2361-calculate-digit-sum-of-a-string) |
 | [2496-count-days-spent-together](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2496-count-days-spent-together) |
@@ -37,6 +38,7 @@ goal is to maintain a consistent streak without skipping even a single day
 |  |
 | ------- |
 | [1648-minimum-insertions-to-balance-a-parentheses-string](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1648-minimum-insertions-to-balance-a-parentheses-string) |
+| [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2418-minimum-sum-of-squared-difference](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2418-minimum-sum-of-squared-difference) |
 | [3153-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3153-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3742-maximum-number-of-items-from-sale-i](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3742-maximum-number-of-items-from-sale-i) |
@@ -154,6 +156,7 @@ goal is to maintain a consistent streak without skipping even a single day
 |  |
 | ------- |
 | [1692-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1692-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2879-minimum-changes-to-make-k-semi-palindromes](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2879-minimum-changes-to-make-k-semi-palindromes) |
 | [3298-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3298-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3742-maximum-number-of-items-from-sale-i](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3742-maximum-number-of-items-from-sale-i) |
