@@ -46,6 +46,7 @@ goal is to maintain a consistent streak without skipping even a single day
 ## Array
 |  |
 | ------- |
+| [0078-subsets](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/0078-subsets) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1308-smallest-string-with-swaps](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1308-smallest-string-with-swaps) |
 | [1380-number-of-closed-islands](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1380-number-of-closed-islands) |
@@ -118,6 +119,7 @@ goal is to maintain a consistent streak without skipping even a single day
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/0078-subsets) |
 | [3153-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3153-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3950-maximum-k-to-sort-a-permutation](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3950-maximum-k-to-sort-a-permutation) |
 | [4205-minimum-xor-path-in-a-grid](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4205-minimum-xor-path-in-a-grid) |
@@ -333,4 +335,8 @@ goal is to maintain a consistent streak without skipping even a single day
 |  |
 | ------- |
 | [2201-valid-arrangement-of-pairs](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2201-valid-arrangement-of-pairs) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
