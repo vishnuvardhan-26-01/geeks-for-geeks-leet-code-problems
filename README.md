@@ -110,6 +110,7 @@ goal is to maintain a consistent streak without skipping even a single day
 ## Hash Table
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/0141-linked-list-cycle) |
 | [1308-smallest-string-with-swaps](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1308-smallest-string-with-swaps) |
 | [1459-apply-discount-every-n-orders](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1459-apply-discount-every-n-orders) |
 | [2833-count-zero-request-servers](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2833-count-zero-request-servers) |
@@ -241,6 +242,7 @@ goal is to maintain a consistent streak without skipping even a single day
 ## Two Pointers
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/0141-linked-list-cycle) |
 | [0908-middle-of-the-linked-list](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/0908-middle-of-the-linked-list) |
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1486-find-the-distance-value-between-two-arrays) |
 | [2879-minimum-changes-to-make-k-semi-palindromes](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2879-minimum-changes-to-make-k-semi-palindromes) |
@@ -346,5 +348,10 @@ goal is to maintain a consistent streak without skipping even a single day
 ## Linked List
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/0141-linked-list-cycle) |
 | [0908-middle-of-the-linked-list](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/0908-middle-of-the-linked-list) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
