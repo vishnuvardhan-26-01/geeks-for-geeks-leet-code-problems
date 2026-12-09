@@ -15,6 +15,7 @@ goal is to maintain a consistent streak without skipping even a single day
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2243-check-if-all-as-appears-before-all-bs) |
 | [2361-calculate-digit-sum-of-a-string](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2361-calculate-digit-sum-of-a-string) |
+| [2393-match-substring-after-replacement](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2393-match-substring-after-replacement) |
 | [2496-count-days-spent-together](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2496-count-days-spent-together) |
 | [2879-minimum-changes-to-make-k-semi-palindromes](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2879-minimum-changes-to-make-k-semi-palindromes) |
 | [3576-find-subtree-sizes-after-changes](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3576-find-subtree-sizes-after-changes) |
@@ -61,6 +62,7 @@ goal is to maintain a consistent streak without skipping even a single day
 | [2201-valid-arrangement-of-pairs](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2201-valid-arrangement-of-pairs) |
 | [2210-find-target-indices-after-sorting-array](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2210-find-target-indices-after-sorting-array) |
 | [2342-minimum-average-difference](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2342-minimum-average-difference) |
+| [2393-match-substring-after-replacement](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2393-match-substring-after-replacement) |
 | [2418-minimum-sum-of-squared-difference](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2418-minimum-sum-of-squared-difference) |
 | [2833-count-zero-request-servers](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2833-count-zero-request-servers) |
 | [3139-subarrays-distinct-element-sum-of-squares-ii](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3139-subarrays-distinct-element-sum-of-squares-ii) |
@@ -114,6 +116,7 @@ goal is to maintain a consistent streak without skipping even a single day
 | [0141-linked-list-cycle](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/0141-linked-list-cycle) |
 | [1308-smallest-string-with-swaps](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1308-smallest-string-with-swaps) |
 | [1459-apply-discount-every-n-orders](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1459-apply-discount-every-n-orders) |
+| [2393-match-substring-after-replacement](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2393-match-substring-after-replacement) |
 | [2833-count-zero-request-servers](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2833-count-zero-request-servers) |
 | [3139-subarrays-distinct-element-sum-of-squares-ii](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3139-subarrays-distinct-element-sum-of-squares-ii) |
 | [3153-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3153-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -356,4 +359,8 @@ goal is to maintain a consistent streak without skipping even a single day
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/0141-linked-list-cycle) |
+## String Matching
+|  |
+| ------- |
+| [2393-match-substring-after-replacement](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2393-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
