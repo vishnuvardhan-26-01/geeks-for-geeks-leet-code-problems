@@ -62,6 +62,7 @@ goal is to maintain a consistent streak without skipping even a single day
 | [2201-valid-arrangement-of-pairs](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2201-valid-arrangement-of-pairs) |
 | [2210-find-target-indices-after-sorting-array](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2210-find-target-indices-after-sorting-array) |
 | [2342-minimum-average-difference](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2342-minimum-average-difference) |
+| [2388-replace-elements-in-an-array](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2388-replace-elements-in-an-array) |
 | [2393-match-substring-after-replacement](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2393-match-substring-after-replacement) |
 | [2418-minimum-sum-of-squared-difference](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2418-minimum-sum-of-squared-difference) |
 | [2833-count-zero-request-servers](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2833-count-zero-request-servers) |
@@ -116,6 +117,7 @@ goal is to maintain a consistent streak without skipping even a single day
 | [0141-linked-list-cycle](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/0141-linked-list-cycle) |
 | [1308-smallest-string-with-swaps](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1308-smallest-string-with-swaps) |
 | [1459-apply-discount-every-n-orders](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1459-apply-discount-every-n-orders) |
+| [2388-replace-elements-in-an-array](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2388-replace-elements-in-an-array) |
 | [2393-match-substring-after-replacement](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2393-match-substring-after-replacement) |
 | [2833-count-zero-request-servers](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2833-count-zero-request-servers) |
 | [3139-subarrays-distinct-element-sum-of-squares-ii](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3139-subarrays-distinct-element-sum-of-squares-ii) |
@@ -277,6 +279,7 @@ goal is to maintain a consistent streak without skipping even a single day
 |  |
 | ------- |
 | [2361-calculate-digit-sum-of-a-string](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2361-calculate-digit-sum-of-a-string) |
+| [2388-replace-elements-in-an-array](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2388-replace-elements-in-an-array) |
 | [3625-stone-removal-game](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3625-stone-removal-game) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3860-resulting-string-after-adjacent-removals) |
 ## Rolling Hash
