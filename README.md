@@ -23,6 +23,7 @@ goal is to maintain a consistent streak without skipping even a single day
 | [4104-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4104-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [4220-minimum-operations-to-sort-a-string](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4220-minimum-operations-to-sort-a-string) |
 | [4264-first-matching-character-from-both-ends](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4264-first-matching-character-from-both-ends) |
+| [4346-subsequence-after-one-replacement](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4346-subsequence-after-one-replacement) |
 ## Stack
 |  |
 | ------- |
@@ -253,6 +254,7 @@ goal is to maintain a consistent streak without skipping even a single day
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1486-find-the-distance-value-between-two-arrays) |
 | [2879-minimum-changes-to-make-k-semi-palindromes](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2879-minimum-changes-to-make-k-semi-palindromes) |
 | [4264-first-matching-character-from-both-ends](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4264-first-matching-character-from-both-ends) |
+| [4346-subsequence-after-one-replacement](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4346-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
 | ------- |
