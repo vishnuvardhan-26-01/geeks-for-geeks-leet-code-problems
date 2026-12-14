@@ -60,6 +60,7 @@ goal is to maintain a consistent streak without skipping even a single day
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1486-find-the-distance-value-between-two-arrays) |
 | [1692-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1692-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2012-process-tasks-using-servers](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2012-process-tasks-using-servers) |
+| [2193-count-fertile-pyramids-in-a-land](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [2201-valid-arrangement-of-pairs](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2201-valid-arrangement-of-pairs) |
 | [2210-find-target-indices-after-sorting-array](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2210-find-target-indices-after-sorting-array) |
 | [2342-minimum-average-difference](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2342-minimum-average-difference) |
@@ -165,6 +166,7 @@ goal is to maintain a consistent streak without skipping even a single day
 | ------- |
 | [1692-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1692-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2193-count-fertile-pyramids-in-a-land](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [2879-minimum-changes-to-make-k-semi-palindromes](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2879-minimum-changes-to-make-k-semi-palindromes) |
 | [3298-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3298-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3742-maximum-number-of-items-from-sale-i](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3742-maximum-number-of-items-from-sale-i) |
@@ -233,6 +235,7 @@ goal is to maintain a consistent streak without skipping even a single day
 | ------- |
 | [1380-number-of-closed-islands](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1380-number-of-closed-islands) |
 | [1396-count-servers-that-communicate](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1396-count-servers-that-communicate) |
+| [2193-count-fertile-pyramids-in-a-land](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [3823-count-islands-with-total-value-divisible-by-k](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3823-count-islands-with-total-value-divisible-by-k) |
 | [3938-twisted-mirror-path-count](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3938-twisted-mirror-path-count) |
 | [4205-minimum-xor-path-in-a-grid](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4205-minimum-xor-path-in-a-grid) |
