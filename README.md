@@ -82,6 +82,7 @@ goal is to maintain a consistent streak without skipping even a single day
 | [3950-maximum-k-to-sort-a-permutation](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3950-maximum-k-to-sort-a-permutation) |
 | [4041-climbing-stairs-ii](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4041-climbing-stairs-ii) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4078-maximum-alternating-sum-of-squares) |
+| [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [4105-smallest-unique-subarray](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4105-smallest-unique-subarray) |
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
 | [4184-minimum-operations-to-sort-a-permutation](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4184-minimum-operations-to-sort-a-permutation) |
@@ -173,6 +174,7 @@ goal is to maintain a consistent streak without skipping even a single day
 | [3742-maximum-number-of-items-from-sale-i](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3742-maximum-number-of-items-from-sale-i) |
 | [3938-twisted-mirror-path-count](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3938-twisted-mirror-path-count) |
 | [4041-climbing-stairs-ii](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4041-climbing-stairs-ii) |
+| [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [4205-minimum-xor-path-in-a-grid](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4205-minimum-xor-path-in-a-grid) |
 ## Tree
 |  |
