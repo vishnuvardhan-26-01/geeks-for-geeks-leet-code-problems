@@ -29,6 +29,7 @@ goal is to maintain a consistent streak without skipping even a single day
 | ------- |
 | [1078-remove-outermost-parentheses](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1078-remove-outermost-parentheses) |
 | [1648-minimum-insertions-to-balance-a-parentheses-string](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1648-minimum-insertions-to-balance-a-parentheses-string) |
+| [2227-sum-of-subarray-ranges](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2227-sum-of-subarray-ranges) |
 | [3674-count-non-decreasing-subarrays-after-k-operations](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3674-count-non-decreasing-subarrays-after-k-operations) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3860-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
@@ -64,6 +65,7 @@ goal is to maintain a consistent streak without skipping even a single day
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [2201-valid-arrangement-of-pairs](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2201-valid-arrangement-of-pairs) |
 | [2210-find-target-indices-after-sorting-array](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2210-find-target-indices-after-sorting-array) |
+| [2227-sum-of-subarray-ranges](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2227-sum-of-subarray-ranges) |
 | [2342-minimum-average-difference](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2342-minimum-average-difference) |
 | [2388-replace-elements-in-an-array](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2388-replace-elements-in-an-array) |
 | [2393-match-substring-after-replacement](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2393-match-substring-after-replacement) |
@@ -283,6 +285,7 @@ goal is to maintain a consistent streak without skipping even a single day
 ## Monotonic Stack
 |  |
 | ------- |
+| [2227-sum-of-subarray-ranges](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2227-sum-of-subarray-ranges) |
 | [3674-count-non-decreasing-subarrays-after-k-operations](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3674-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Queue
 |  |
