@@ -12,6 +12,7 @@ goal is to maintain a consistent streak without skipping even a single day
 | [1078-remove-outermost-parentheses](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1078-remove-outermost-parentheses) |
 | [1308-smallest-string-with-swaps](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1308-smallest-string-with-swaps) |
 | [1648-minimum-insertions-to-balance-a-parentheses-string](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1648-minimum-insertions-to-balance-a-parentheses-string) |
+| [2184-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2184-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2243-check-if-all-as-appears-before-all-bs) |
 | [2361-calculate-digit-sum-of-a-string](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2361-calculate-digit-sum-of-a-string) |
@@ -170,6 +171,7 @@ goal is to maintain a consistent streak without skipping even a single day
 |  |
 | ------- |
 | [1692-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1692-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2184-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2184-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [2879-minimum-changes-to-make-k-semi-palindromes](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2879-minimum-changes-to-make-k-semi-palindromes) |
