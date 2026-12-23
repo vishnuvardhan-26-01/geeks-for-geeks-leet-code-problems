@@ -15,6 +15,7 @@ goal is to maintain a consistent streak without skipping even a single day
 | [2184-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2184-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2243-check-if-all-as-appears-before-all-bs) |
+| [2340-total-appeal-of-a-string](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2340-total-appeal-of-a-string) |
 | [2361-calculate-digit-sum-of-a-string](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2361-calculate-digit-sum-of-a-string) |
 | [2393-match-substring-after-replacement](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2393-match-substring-after-replacement) |
 | [2496-count-days-spent-together](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2496-count-days-spent-together) |
@@ -128,6 +129,7 @@ goal is to maintain a consistent streak without skipping even a single day
 | [0141-linked-list-cycle](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/0141-linked-list-cycle) |
 | [1308-smallest-string-with-swaps](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1308-smallest-string-with-swaps) |
 | [1459-apply-discount-every-n-orders](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1459-apply-discount-every-n-orders) |
+| [2340-total-appeal-of-a-string](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2340-total-appeal-of-a-string) |
 | [2388-replace-elements-in-an-array](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2388-replace-elements-in-an-array) |
 | [2393-match-substring-after-replacement](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2393-match-substring-after-replacement) |
 | [2833-count-zero-request-servers](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2833-count-zero-request-servers) |
@@ -178,6 +180,7 @@ goal is to maintain a consistent streak without skipping even a single day
 | [2184-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2184-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2193-count-fertile-pyramids-in-a-land) |
+| [2340-total-appeal-of-a-string](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2340-total-appeal-of-a-string) |
 | [2879-minimum-changes-to-make-k-semi-palindromes](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2879-minimum-changes-to-make-k-semi-palindromes) |
 | [3298-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3298-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3742-maximum-number-of-items-from-sale-i](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3742-maximum-number-of-items-from-sale-i) |
