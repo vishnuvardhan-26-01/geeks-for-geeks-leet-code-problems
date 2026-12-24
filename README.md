@@ -149,6 +149,7 @@ goal is to maintain a consistent streak without skipping even a single day
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/0319-bulb-switcher) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1307-ugly-number-iii](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1307-ugly-number-iii) |
 | [1477-product-of-the-last-k-numbers](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1477-product-of-the-last-k-numbers) |
@@ -392,4 +393,8 @@ goal is to maintain a consistent streak without skipping even a single day
 |  |
 | ------- |
 | [2393-match-substring-after-replacement](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2393-match-substring-after-replacement) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
