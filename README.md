@@ -143,6 +143,7 @@ goal is to maintain a consistent streak without skipping even a single day
 |  |
 | ------- |
 | [0078-subsets](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/0078-subsets) |
+| [0672-bulb-switcher-ii](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/0672-bulb-switcher-ii) |
 | [3153-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3153-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3950-maximum-k-to-sort-a-permutation](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3950-maximum-k-to-sort-a-permutation) |
 | [4205-minimum-xor-path-in-a-grid](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4205-minimum-xor-path-in-a-grid) |
@@ -151,6 +152,7 @@ goal is to maintain a consistent streak without skipping even a single day
 | ------- |
 | [0319-bulb-switcher](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/0319-bulb-switcher) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/0672-bulb-switcher-ii) |
 | [1307-ugly-number-iii](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1307-ugly-number-iii) |
 | [1477-product-of-the-last-k-numbers](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1477-product-of-the-last-k-numbers) |
 | [1692-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1692-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -232,6 +234,7 @@ goal is to maintain a consistent streak without skipping even a single day
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/0672-bulb-switcher-ii) |
 | [1308-smallest-string-with-swaps](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1308-smallest-string-with-swaps) |
 | [1309-sort-items-by-groups-respecting-dependencies](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
 | [1380-number-of-closed-islands](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1380-number-of-closed-islands) |
@@ -243,6 +246,7 @@ goal is to maintain a consistent streak without skipping even a single day
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/0672-bulb-switcher-ii) |
 | [1308-smallest-string-with-swaps](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1308-smallest-string-with-swaps) |
 | [1309-sort-items-by-groups-respecting-dependencies](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
 | [1380-number-of-closed-islands](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1380-number-of-closed-islands) |
