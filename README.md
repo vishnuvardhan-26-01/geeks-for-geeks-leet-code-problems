@@ -93,6 +93,7 @@ goal is to maintain a consistent streak without skipping even a single day
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
 | [4184-minimum-operations-to-sort-a-permutation](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4184-minimum-operations-to-sort-a-permutation) |
 | [4205-minimum-xor-path-in-a-grid](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4205-minimum-xor-path-in-a-grid) |
+| [4212-toggle-light-bulbs](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4212-toggle-light-bulbs) |
 | [4230-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4230-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [4257-sum-of-sortable-integers](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4257-sum-of-sortable-integers) |
 ## Binary Search
@@ -116,6 +117,7 @@ goal is to maintain a consistent streak without skipping even a single day
 | [3847-minimum-swaps-to-sort-by-digit-sum](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3847-minimum-swaps-to-sort-by-digit-sum) |
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4078-maximum-alternating-sum-of-squares) |
+| [4212-toggle-light-bulbs](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4212-toggle-light-bulbs) |
 | [4257-sum-of-sortable-integers](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4257-sum-of-sortable-integers) |
 ## Heap (Priority Queue)
 |  |
@@ -139,6 +141,7 @@ goal is to maintain a consistent streak without skipping even a single day
 | [3847-minimum-swaps-to-sort-by-digit-sum](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3847-minimum-swaps-to-sort-by-digit-sum) |
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4105-smallest-unique-subarray](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4105-smallest-unique-subarray) |
+| [4212-toggle-light-bulbs](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4212-toggle-light-bulbs) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -313,6 +316,7 @@ goal is to maintain a consistent streak without skipping even a single day
 | [2388-replace-elements-in-an-array](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2388-replace-elements-in-an-array) |
 | [3625-stone-removal-game](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3625-stone-removal-game) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3860-resulting-string-after-adjacent-removals) |
+| [4212-toggle-light-bulbs](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4212-toggle-light-bulbs) |
 ## Rolling Hash
 |  |
 | ------- |
