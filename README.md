@@ -26,6 +26,7 @@ goal is to maintain a consistent streak without skipping even a single day
 | [4104-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4104-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [4220-minimum-operations-to-sort-a-string](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4220-minimum-operations-to-sort-a-string) |
 | [4264-first-matching-character-from-both-ends](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4264-first-matching-character-from-both-ends) |
+| [4275-traffic-signal-color](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4275-traffic-signal-color) |
 | [4346-subsequence-after-one-replacement](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4346-subsequence-after-one-replacement) |
 ## Stack
 |  |
@@ -166,6 +167,7 @@ goal is to maintain a consistent streak without skipping even a single day
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
 | [4147-minimum-cost-to-acquire-required-items](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4147-minimum-cost-to-acquire-required-items) |
 | [4257-sum-of-sortable-integers](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4257-sum-of-sortable-integers) |
+| [4275-traffic-signal-color](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4275-traffic-signal-color) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -317,6 +319,7 @@ goal is to maintain a consistent streak without skipping even a single day
 | [3625-stone-removal-game](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3625-stone-removal-game) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/3860-resulting-string-after-adjacent-removals) |
 | [4212-toggle-light-bulbs](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4212-toggle-light-bulbs) |
+| [4275-traffic-signal-color](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4275-traffic-signal-color) |
 ## Rolling Hash
 |  |
 | ------- |
