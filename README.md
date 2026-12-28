@@ -97,6 +97,7 @@ goal is to maintain a consistent streak without skipping even a single day
 | [4212-toggle-light-bulbs](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4212-toggle-light-bulbs) |
 | [4230-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4230-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [4257-sum-of-sortable-integers](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4257-sum-of-sortable-integers) |
+| [4330-minimum-lights-to-illuminate-a-road](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4330-minimum-lights-to-illuminate-a-road) |
 ## Binary Search
 |  |
 | ------- |
@@ -351,6 +352,7 @@ goal is to maintain a consistent streak without skipping even a single day
 | ------- |
 | [1477-product-of-the-last-k-numbers](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1477-product-of-the-last-k-numbers) |
 | [2342-minimum-average-difference](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2342-minimum-average-difference) |
+| [4330-minimum-lights-to-illuminate-a-road](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/4330-minimum-lights-to-illuminate-a-road) |
 ## Least Common Multiple
 |  |
 | ------- |
