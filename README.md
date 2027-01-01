@@ -101,6 +101,7 @@ goal is to maintain a consistent streak without skipping even a single day
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/0278-first-bad-version) |
 | [1307-ugly-number-iii](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1307-ugly-number-iii) |
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/1486-find-the-distance-value-between-two-arrays) |
 | [2210-find-target-indices-after-sorting-array](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/2210-find-target-indices-after-sorting-array) |
@@ -410,4 +411,8 @@ goal is to maintain a consistent streak without skipping even a single day
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/vishnuvardhan-26-01/geeks-for-geeks-leet-code-problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
